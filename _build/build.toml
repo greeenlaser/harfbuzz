@@ -14,15 +14,6 @@ hb_bin_deb=[ "build/temp/debug-windows/harfbuzzd.lib", "build/${version}/harfbuz
 hb_include=[ "src", "build/${version}/include", "copy" ]
 hb_license=[ "../COPYING", "build/${version}/LICENSE", "copy" ]
 
-[windows-gnu-sync]
-hb_copy_src=[ "../src", "src", "copy" ]
-
-[windows-gnu-post-build-sync]
-hb_bin_rel=[ "build/temp/release-windows-gnu/harfbuzz-gnu.lib", "build/${version}/harfbuzz-gnu.lib", "copy" ]
-hb_bin_deb=[ "build/temp/debug-windows-gnu/harfbuzz-gnud.lib", "build/${version}/harfbuzz-gnud.lib", "copy" ]
-hb_include=[ "src", "build/${version}/include", "copy" ]
-hb_license=[ "../COPYING", "build/${version}/LICENSE", "copy" ]
-
 [linux-sync]
 hb_copy_src=[ "../src", "src", "copy" ]
 
