@@ -14,9 +14,8 @@ Release version: 14.5.0
 ## How to build from source
 
 1) open your console in the folder where `project.kmake` is at.
-2) type `python build.py sync` to sync dependencies, this needs to be done only once unless build.toml or project.kmake changes
-3) type `python build.py build` to build all applicable targets for your OS (windows on windows, or windows-gnu and linux on linux),
-add `windows`, `windows-gnu` or `linux` to target a specific build type
+2) type `python build.py` to sync dependencies, this needs to be done only once unless build.toml or project.kmake changes
+3) type `python build.py build` every other time when building again to build for your target OS (windows or linux)
 4) Optional: type `./clean-include.sh` to clean the output of junk files it does not need for distribution
 
 The compiled executable/binary and its files will be placed to `build/` inside the version folder with the name of the target you chose.
